@@ -1,6 +1,6 @@
-**Name: Prakhar Bhardwaj**\
-**Reg No: 23MEI10051**\
-**Application no: IN26011412**
+**Name: Itisha Maheshwari**\
+**Reg No: 23BCE10851**\
+**Application no: IN26011626**
 
 # AI-ML-Assignment-2
 # Telco Customer Churn Prediction
